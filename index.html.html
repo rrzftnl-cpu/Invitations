@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day Invitation 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+```
+    body {
+        font-family: 'Georgia', serif;
+        background: linear-gradient(135deg, #87CEEB 0%, #FF69B4 100%);
+        min-height: 100vh;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        overflow-x: hidden;
+    }
+
+    /* Blue Peonies Background Decorations */
+    body::before,
+    body::after {
+        content: '';
+        position: fixed;
+        width: 300px;
+        height: 300px;
+        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><radialGradient id="peonyGrad" cx="50%" cy="50%"><stop offset="0%" style="stop-color:%234A90E2;stop-opacity:0.9"/><stop offset="50%" style="stop-color:%236BB6FF;stop-opacity:0.7"/><stop offset="100%" style="stop-color:%2387CEEB;stop-opacity:0.5"/></radialGradient></defs><g transform="translate(100,100)"><circle cx="0" cy="0" r="15" fill="url(%23peonyGrad)" opacity="0.9"/><g><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad)" opacity="0.8" transform="rotate(0)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad)" opacity="0.8" transform="rotate(30)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad)" opacity="0.8" transform="rotate(60)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad)" opacity="0.8" transform="rotate(90)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad)" opacity="0.8" transform="rotate(120)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad)" opacity="0.8" transform="rotate(150)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad)" opacity="0.8" transform="rotate(180)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad)" opacity="0.8" transform="rotate(210)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad)" opacity="0.8" transform="rotate(240)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad)" opacity="0.8" transform="rotate(270)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad)" opacity="0.8" transform="rotate(300)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad)" opacity="0.8" transform="rotate(330)"/></g><g><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad)" opacity="0.9" transform="rotate(15)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad)" opacity="0.9" transform="rotate(45)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad)" opacity="0.9" transform="rotate(75)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad)" opacity="0.9" transform="rotate(105)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad)" opacity="0.9" transform="rotate(135)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad)" opacity="0.9" transform="rotate(165)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad)" opacity="0.9" transform="rotate(195)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad)" opacity="0.9" transform="rotate(225)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad)" opacity="0.9" transform="rotate(255)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad)" opacity="0.9" transform="rotate(285)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad)" opacity="0.9" transform="rotate(315)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad)" opacity="0.9" transform="rotate(345)"/></g></g></svg>');
+        background-size: contain;
+        background-repeat: no-repeat;
+        opacity: 0.3;
+        z-index: 0;
+        pointer-events: none;
+    }
+
+    body::before {
+        top: -50px;
+        left: -80px;
+        animation: floatPeony1 6s ease-in-out infinite;
+    }
+
+    body::after {
+        bottom: -50px;
+        right: -80px;
+        transform: rotate(180deg);
+        animation: floatPeony2 7s ease-in-out infinite;
+    }
+
+    .peony-decoration {
+        position: fixed;
+        width: 250px;
+        height: 250px;
+        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><radialGradient id="peonyGrad2" cx="50%" cy="50%"><stop offset="0%" style="stop-color:%234A90E2;stop-opacity:0.9"/><stop offset="50%" style="stop-color:%236BB6FF;stop-opacity:0.7"/><stop offset="100%" style="stop-color:%2387CEEB;stop-opacity:0.5"/></radialGradient></defs><g transform="translate(100,100)"><circle cx="0" cy="0" r="15" fill="url(%23peonyGrad2)" opacity="0.9"/><g><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad2)" opacity="0.8" transform="rotate(0)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad2)" opacity="0.8" transform="rotate(30)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad2)" opacity="0.8" transform="rotate(60)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad2)" opacity="0.8" transform="rotate(90)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad2)" opacity="0.8" transform="rotate(120)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad2)" opacity="0.8" transform="rotate(150)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad2)" opacity="0.8" transform="rotate(180)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad2)" opacity="0.8" transform="rotate(210)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad2)" opacity="0.8" transform="rotate(240)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad2)" opacity="0.8" transform="rotate(270)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad2)" opacity="0.8" transform="rotate(300)"/><ellipse cx="0" cy="-25" rx="12" ry="20" fill="url(%23peonyGrad2)" opacity="0.8" transform="rotate(330)"/></g><g><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad2)" opacity="0.9" transform="rotate(15)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad2)" opacity="0.9" transform="rotate(45)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad2)" opacity="0.9" transform="rotate(75)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad2)" opacity="0.9" transform="rotate(105)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad2)" opacity="0.9" transform="rotate(135)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad2)" opacity="0.9" transform="rotate(165)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad2)" opacity="0.9" transform="rotate(195)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad2)" opacity="0.9" transform="rotate(225)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad2)" opacity="0.9" transform="rotate(255)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad2)" opacity="0.9" transform="rotate(285)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad2)" opacity="0.9" transform="rotate(315)"/><ellipse cx="0" cy="-18" rx="10" ry="16" fill="url(%23peonyGrad2)" opacity="0.9" transform="rotate(345)"/></g></g></svg>');
+        background-size: contain;
+        background-repeat: no-repeat;
+        opacity: 0.25;
+        z-index: 0;
+        pointer-events: none;
+    }
+
+    .peony-1 {
+        top: 10%;
+        right: 5%;
+        animation: floatPeony3 8s ease-in-out infinite;
+    }
+
+    .peony-2 {
+        bottom: 15%;
+        left: 5%;
+        width: 200px;
+        height: 200px;
+        animation: floatPeony4 9s ease-in-out infinite;
+    }
+
+    .peony-3 {
+        top: 50%;
+        left: -60px;
+        width: 180px;
+        height: 180px;
+        animation: floatPeony5 7.5s ease-in-out infinite;
+    }
+
+    .peony-4 {
+        top: 30%;
+        right: -40px;
+        width: 220px;
+        height: 220px;
+        animation: floatPeony6 8.5s ease-in-out infinite;
+    }
+
+    @keyframes floatPeony1 {
+        0%, 100% { transform: translate(0, 0) rotate(0deg); }
+        50% { transform: translate(10px, 15px) rotate(5deg); }
+    }
+
+    @keyframes floatPeony2 {
+        0%, 100% { transform: translate(0, 0) rotate(180deg); }
+        50% { transform: translate(-10px, -15px) rotate(185deg); }
+    }
+
+    @keyframes floatPeony3 {
+        0%, 100% { transform: translate(0, 0) rotate(0deg); }
+        50% { transform: translate(-8px, 12px) rotate(-3deg); }
+    }
+
+    @keyframes floatPeony4 {
+        0%, 100% { transform: translate(0, 0) rotate(0deg); }
+        50% { transform: translate(12px, -8px) rotate(4deg); }
+    }
+
+    @keyframes floatPeony5 {
+        0%, 100% { transform: translate(0, 0) rotate(0deg); }
+        50% { transform: translate(8px, 10px) rotate(-2deg); }
+    }
+
+    @keyframes floatPeony6 {
+        0%, 100% { transform: translate(0, 0) rotate(0deg); }
+        50% { transform: translate(-6px, 8px) rotate(3deg); }
+    }
+
+    .container {
+        max-width: 600px;
+        width: 100%;
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        overflow: hidden;
+        position: relative;
+        z-index: 1;
+    }
+
+    .header {
+        background: linear-gradient(135deg, #87CEEB 0%, #FF69B4 100%);
+        padding: 40px 30px;
+        text-align: center;
+        color: white;
+    }
+
+    .header h1 {
+        font-family: 'Great Vibes', cursive;
+        font-size: 3em;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        font-weight: 400;
+    }
+
+    .hearts {
+        font-size: 2em;
+        animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+    }
+
+    .event-details {
+        background: linear-gradient(135deg, #E0F6FF 0%, #FFE0F0 100%);
+        padding: 30px;
+        text-align: center;
+        border-bottom: 3px solid #FF69B4;
+    }
+
+    .event-details h2 {
+        font-family: 'Playfair Display', serif;
+        color: #FF1493;
+        margin-bottom: 20px;
+        font-size: 2em;
+        font-weight: 700;
+    }
+
+    .detail-item {
+        margin: 15px 0;
+        font-size: 1.2em;
+        color: #333;
+    }
+
+    .detail-item strong {
+        color: #FF69B4;
+        display: inline-block;
+        min-width: 80px;
+    }
+
+    .quiz-section {
+        padding: 40px 30px;
+    }
+
+    .quiz-section h3 {
+        font-family: 'Playfair Display', serif;
+        color: #1E90FF;
+        margin-bottom: 30px;
+        text-align: center;
+        font-size: 1.8em;
+        font-style: italic;
+    }
+
+    .question {
+        margin-bottom: 30px;
+        padding: 20px;
+        background: #F0F8FF;
+        border-radius: 10px;
+        border-left: 4px solid #87CEEB;
+    }
+
+    .question-text {
+        font-size: 1.1em;
+        font-weight: bold;
+        color: #333;
+        margin-bottom: 15px;
+    }
+
+    .options {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .option {
+        display: flex;
+        align-items: center;
+        padding: 12px 15px;
+        background: white;
+        border: 2px solid #e0e0e0;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .option:hover {
+        border-color: #FF69B4;
+        background: #FFE0F0;
+        transform: translateX(5px);
+    }
+
+    .option input[type="radio"] {
+        margin-right: 10px;
+        width: 20px;
+        height: 20px;
+        cursor: pointer;
+    }
+
+    .option label {
+        cursor: pointer;
+        flex: 1;
+        font-size: 1em;
+        color: #555;
+    }
+
+    .submit-btn {
+        width: 100%;
+        padding: 15px;
+        background: linear-gradient(135deg, #87CEEB 0%, #FF69B4 100%);
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 1.2em;
+        font-weight: bold;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+        margin-top: 20px;
+    }
+
+    .submit-btn:hover {
+        transform: scale(1.02);
+    }
+
+    .footer {
+        text-align: center;
+        padding: 20px;
+        background: linear-gradient(135deg, #E0F6FF 0%, #FFE0F0 100%);
+        color: #666;
+        font-style: italic;
+    }
+
+    @media (max-width: 600px) {
+        .header h1 {
+            font-size: 2.5em;
+        }
+        
+        .event-details h2 {
+            font-size: 1.6em;
+        }
+        
+        .detail-item {
+            font-size: 1em;
+        }
+
+        .peony-decoration {
+            width: 150px;
+            height: 150px;
+        }
+
+        body::before,
+        body::after {
+            width: 200px;
+            height: 200px;
+        }
+    }
+@media (max-width: 900px) { 
+img { 
+   max-width: 100%;
+   height: auto;
+}
+
+.table-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+}	
+
+
+</style>
+```
+
+</head>
+<body>
+    <!-- Blue Peony Decorations -->
+    <div class="peony-decoration peony-1"></div>
+    <div class="peony-decoration peony-2"></div>
+    <div class="peony-decoration peony-3"></div>
+    <div class="peony-decoration peony-4"></div>
+
+```
+<div class="container">
+    <div class="header">
+        <div class="hearts">💕 💝 💕</div>
+        <h1>You're Invited!</h1>
+        <div class="hearts">💕 💝 💕</div>
+    </div>
+
+    <div class="event-details">
+        <h2>Valentine's Day Celebration</h2>
+        <div class="detail-item">
+            <strong>When:</strong> February 14, 12:00 PM
+        </div>
+        <div class="detail-item">
+            <strong>Where:</strong> Asuk
+        </div>
+        <div class="detail-item">
+            <strong>RSVP:</strong> Please complete the questionnaire below
+        </div>
+    </div>
+
+    <div class="quiz-section">
+        <h3>Before You Come... Answer These! 💭</h3>
+        <form id="quizForm">
+            <div class="question">
+                <div class="question-text">1. What is the first gift I gave to you?</div>
+                <div class="options">
+                    <div class="option">
+                        <input type="radio" id="q1a" name="q1" value="A">
+                        <label for="q1a">A. Make up</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q1b" name="q1" value="B">
+                        <label for="q1b">B. Bag</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q1c" name="q1" value="C">
+                        <label for="q1c">C. Clothes</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question">
+                <div class="question-text">2. What cafe did we take our first date?</div>
+                <div class="options">
+                    <div class="option">
+                        <input type="radio" id="q2a" name="q2" value="A">
+                        <label for="q2a">A. Urban Brew</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q2b" name="q2" value="B">
+                        <label for="q2b">B. Cafe Wagon</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q2c" name="q2" value="C">
+                        <label for="q2c">C. Starbucks</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question">
+                <div class="question-text">3. When is our Anniversary?</div>
+                <div class="options">
+                    <div class="option">
+                        <input type="radio" id="q3a" name="q3" value="A">
+                        <label for="q3a">A. August 3</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q3b" name="q3" value="B">
+                        <label for="q3b">B. August 8</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q3c" name="q3" value="C">
+                        <label for="q3c">C. August 16</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question">
+                <div class="question-text">4. Where did we go last 1st week of September?</div>
+                <div class="options">
+                    <div class="option">
+                        <input type="radio" id="q4a" name="q4" value="A">
+                        <label for="q4a">A. Pasig</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q4b" name="q4" value="B">
+                        <label for="q4b">B. Pasay</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q4c" name="q4" value="C">
+                        <label for="q4c">C. Valenzuela</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question">
+                <div class="question-text">5. Do you think we can still make it?</div>
+                <div class="options">
+                    <div class="option">
+                        <input type="radio" id="q5a" name="q5" value="A">
+                        <label for="q5a">A. Yes</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question">
+                <div class="question-text">6. Will you be my Valentine?</div>
+                <div class="options">
+                    <div class="option">
+                        <input type="radio" id="q6a" name="q6" value="A">
+                        <label for="q6a">A. Yes</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="q6b" name="q6" value="B">
+                        <label for="q6b">B. Yes</label>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit My Answers 💝</button>
+        </form>
+    </div>
+
+    <div class="footer">
+        Can't wait to see you! 💕
+    </div>
+</div>
+
+<script>
+    document.getElementById('quizForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const answers = {
+            q1: document.querySelector('input[name="q1"]:checked'),
+            q2: document.querySelector('input[name="q2"]:checked'),
+            q3: document.querySelector('input[name="q3"]:checked'),
+            q4: document.querySelector('input[name="q4"]:checked'),
+            q5: document.querySelector('input[name="q5"]:checked'),
+            q6: document.querySelector('input[name="q6"]:checked')
+        };
+
+        let allAnswered = true;
+        for (let q in answers) {
+            if (!answers[q]) {
+                allAnswered = false;
+                break;
+            }
+        }
+
+        if (!allAnswered) {
+            alert('Please answer all questions! 💕');
+            return;
+        }
+
+        // Get the answer text for each question
+        const questions = [
+            "What is the first gift I gave to you?",
+            "What cafe did we take our first date?",
+            "When is our Anniversary?",
+            "Where did we go last 1st week of September?",
+            "Do you think we can still make it?",
+            "Will you be my Valentine?"
+        ];
+
+        const answerTexts = {
+            q1: { A: "Make up", B: "Bag", C: "Clothes" },
+            q2: { A: "Urban Brew", B: "Cafe Wagon", C: "Starbucks" },
+            q3: { A: "August 3", B: "August 8", C: "August 16" },
+            q4: { A: "Pasig", B: "Pasay", C: "Valenzuela" },
+            q5: { A: "Yes" },
+            q6: { A: "Yes", B: "Yes" }
+        };
+
+        let emailBody = "Valentine's Day Invitation Responses\n\n";
+        Object.keys(answers).forEach((key, index) => {
+            const answerValue = answers[key].value;
+            const answerText = answerTexts[key][answerValue];
+            emailBody += `${index + 1}. ${questions[index]}\n   Answer: ${answerValue}. ${answerText}\n\n`;
+        });
+
+        // Create mailto link
+        const mailto = 'mailto:realrobinflores1@yahoo.com?subject=Valentine\'s Day RSVP Response&body=' + encodeURIComponent(emailBody);
+        
+        // Open email client
+        window.location.href = mailto;
+        
+        // Show confirmation
+        setTimeout(function() {
+            alert('Thank you for answering! 💝\n\nYour email client will open to send your responses.\n\nSee you on Valentine\'s Day! 💕');
+        }, 500);
+    });
+</script>
+```
+
+<p style="bottom: 10px; right: 10px; position: absolute;"><a href="https://wordtohtml.net/?utm_source=wth_free_doc_conversion_link&utm_medium=external" target="_blank" style="font-size:11px; color: #d0d0d0">Converted to HTML with WordToHTML.net</a><span style="font-size:11px; color: #d0d0d0"> | </span><a href="https://documentconverter.pro/?utm_source=wth_free_doc_conversion_link&utm_medium=external" target="_blank" style="font-size:11px; color: #d0d0d0">Document Converter for Windows</a></p>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"4581d6a58cf94e929fad52deda295622","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
